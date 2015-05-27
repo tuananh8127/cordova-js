@@ -2,7 +2,7 @@
   "author": "Gord Tanner <gtanner@gmail.com> (http://github.com/gtanner)",
   "name": "cordova-js",
   "description": "Cordova JavaScript: a unified JavaScript layer for the Cordova suite of projects enabling cross-platform native mobile development of applications using HTML, CSS and JavaScript.",
-  "version": "3.9.1-dev",
+  "version": "4.0.0",
   "homepage": "http://cordova.apache.org",
   "repository": {
     "type": "git",
@@ -13,8 +13,8 @@
   },
   "scripts": {
     "test": "grunt test",
-    "build": "grunt compile",
-    "build-browserify": "grunt compile-browserify"
+    "build": "node init && grunt compile",
+    "build-browserify": "node init && grunt compile-browserify"
   },
   "contributors": [
     {
@@ -59,7 +59,7 @@
     },
     {
       "name": "Steve Gill",
-      "email": "stevengill97@gmail.com" 
+      "email": "stevengill97@gmail.com"
     }
   ],
   "devDependencies": {
@@ -74,14 +74,13 @@
     "grunt-cli": "0.1.13",
     "cordova-android": "4.0.x",
     "cordova-ios": "3.8.x",
-    "cordova-blackberry10": "3.7.x" ,
+    "cordova-blackberry10": "3.7.x",
     "cordova-firefoxos": "3.6.x",
     "cordova-ubuntu": "4.0.x",
     "cordova-amazon-fireos": "3.6.x",
     "cordova-wp8": "3.8.x",
     "cordova-windows": "3.8.x",
     "cordova-browser": "3.6.x"
-
   },
   "dependencies": {
     "browserify": "10.1.3",
