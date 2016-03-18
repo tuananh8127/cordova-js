@@ -2,7 +2,7 @@
   "author": "Gord Tanner <gtanner@gmail.com> (http://github.com/gtanner)",
   "name": "cordova-js",
   "description": "Cordova JavaScript: a unified JavaScript layer for the Cordova suite of projects enabling cross-platform native mobile development of applications using HTML, CSS and JavaScript.",
-  "version": "4.1.4-dev",
+  "version": "4.1.4",
   "homepage": "http://cordova.apache.org",
   "repository": {
     "type": "git",
@@ -10,8 +10,8 @@
   },
   "scripts": {
     "test": "grunt test",
-    "build": "grunt compile",
-    "build-browserify": "grunt compile-browserify"
+    "build": "node init && grunt compile",
+    "build-browserify": "node init && grunt compile-browserify"
   },
   "contributors": [
     {
@@ -74,17 +74,17 @@
   "dependencies": {
     "browserify": "10.1.3"
   },
-  "cordova-platforms" : {
-    "cordova-android"       : "../cordova-android",
-    "cordova-ios"           : "../cordova-ios",
-    "cordova-blackberry10"  : "../cordova-blackberry" ,
-    "cordova-firefoxos"     : "../cordova-firefoxos",
-    "cordova-ubuntu"        : "../cordova-ubuntu",
-    "cordova-amazon-fireos" : "../cordova-amazon-fireos",
-    "cordova-wp8"           : "../cordova-wp8",
-    "cordova-windows"       : "../cordova-windows",
-    "cordova-osx"           : "../cordova-osx",
-    "cordova-browser"       : "../cordova-browser",
-    "cordova-webos"         : "../cordova-webos"
+  "cordova-platforms": {
+    "cordova-android": "../cordova-android",
+    "cordova-ios": "../cordova-ios",
+    "cordova-blackberry10": "../cordova-blackberry",
+    "cordova-firefoxos": "../cordova-firefoxos",
+    "cordova-ubuntu": "../cordova-ubuntu",
+    "cordova-amazon-fireos": "../cordova-amazon-fireos",
+    "cordova-wp8": "../cordova-wp8",
+    "cordova-windows": "../cordova-windows",
+    "cordova-osx": "../cordova-osx",
+    "cordova-browser": "../cordova-browser",
+    "cordova-webos": "../cordova-webos"
   }
 }
